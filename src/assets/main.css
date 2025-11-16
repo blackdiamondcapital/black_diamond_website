@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Components (no Tailwind @apply to ensure v4 compatibility) */
+.btn-primary {
+  color: #ffffff;
+  padding: 0.75rem 1.5rem; /* px-6 py-3 */
+  border-radius: 0.5rem;   /* rounded-lg */
+  font-weight: 600;        /* font-semibold */
+  transition: all 0.3s ease; /* transition-all duration-300 */
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); /* shadow-lg */
+  background-image: linear-gradient(to right, #2563EB, #06B6D4);
+}
+.btn-primary:hover {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); /* shadow-xl */
+  background-image: linear-gradient(to right, #1D4ED8, #0891B2);
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #2563EB;          /* text-blue-600 */
+  padding: 0.75rem 1.5rem; /* px-6 py-3 */
+  border-radius: 0.5rem;   /* rounded-lg */
+  font-weight: 600;        /* font-semibold */
+  border: 2px solid #2563EB; /* border-2 border-blue-600 */
+  transition: all 0.3s ease; /* transition-all duration-300 */
+}
+.btn-secondary:hover {
+  background-color: #eff6ff; /* bg-blue-50 */
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 0.75rem; /* rounded-xl */
+  padding: 1.5rem;        /* p-6 */
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1); /* shadow-lg */
+}
+.card:hover {
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25); /* shadow-2xl */
+}
+
+.section-title {
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: 700;   /* font-bold */
+  color: #111827;     /* text-gray-900 */
+  margin-bottom: 1rem;/* mb-4 */
+}
+
+.section-subtitle {
+  font-size: 1.25rem; /* text-xl */
+  color: #4b5563;     /* text-gray-600 */
+  max-width: 48rem;   /* max-w-3xl */
+  margin-left: auto;  /* mx-auto */
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 3rem;
+    line-height: 1;
+  }
+}
